@@ -1,0 +1,16 @@
+{
+  "versions": [
+    {
+      "version": "29.0",
+      "file": "meddra_29.0.json.enc",
+      "builtAt": "2026-11-19",
+      "bytes": 1919323
+    },
+    {
+      "version": "29.1",
+      "file": "meddra_29.1.json.enc",
+      "builtAt": "2026-11-19",
+      "bytes": 1929405
+    }
+  ]
+}
